@@ -7,7 +7,13 @@ redirect_from:
   - /about.html
 ---
 
-I am Junteng Liu, a first-year PhD candidate at the HKUST NLP Group. I graduated from Shanghai Jiao Tong University (SJTU) in June 2024. My research focuses on natural language processing and machine learning.
+Personal Details
+======
+
+* **Name:** Junteng Liu
+* **Position:** First-year PhD candidate at HKUST NLP Group
+* **Graduated from Shanghai Jiao Tong University (SJTU) in June 2024**
+* **Research focus:** Natural Language Processing and Machine Learning
 
 Academic Background
 ======
@@ -25,7 +31,7 @@ Research Experience
 * **Research Intern**, Tencent WXG (June 2024 – September 2024) — advised by Zifei Shan
 * **Research Intern**, Shanghai AI Lab (June 2023 – December 2023) — advised by Prof. Yu Cheng
 
-Research Interests and Skills
+Skills and Research Interests
 ======
 
 * Natural Language Processing
