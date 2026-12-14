@@ -18,8 +18,8 @@ Personal Details
 Academic Background
 ======
 
-* **Ph.D. in Computer Science**, Hong Kong University of Science and Technology (HKUST), 2024 – Present
-* **B.Eng.**, Shanghai Jiao Tong University (SJTU), 2020 – 2024
+* **Ph.D. in Computer Science**, Hong Kong University of Science and Technology (HKUST), 2024-Present
+* **B.Eng.**, Shanghai Jiao Tong University (SJTU), 2020-2024
 * **Zhiyuan Honor Scholarship**, Shanghai Jiao Tong University
 
 I am advised by Professor Junxian He at the HKUST NLP Group, who previously advised me during my undergraduate studies at SJTU.
@@ -27,9 +27,9 @@ I am advised by Professor Junxian He at the HKUST NLP Group, who previously advi
 Research Experience
 ======
 
-* **Research Intern**, MINIMAX (February 2025 – Present)
-* **Research Intern**, Tencent WXG (June 2024 – September 2024) — advised by Zifei Shan
-* **Research Intern**, Shanghai AI Lab (June 2023 – December 2023) — advised by Prof. Yu Cheng
+* **Research Intern**, MINIMAX (February 2025 - Present)
+* **Research Intern**, Tencent WXG (June 2024 - September 2024) — advised by Zifei Shan
+* **Research Intern**, Shanghai AI Lab (June 2023 - December 2023) — advised by Prof. Yu Cheng
 
 Skills and Research Interests
 ======
