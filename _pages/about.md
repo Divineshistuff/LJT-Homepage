@@ -12,7 +12,7 @@ Personal Details
 
 * **Name:** Junteng Liu
 * **Position:** First-year PhD candidate at HKUST NLP Group
-* **Graduated from Shanghai Jiao Tong University (SJTU) in June 2024**
+* **Graduation:** Graduated from Shanghai Jiao Tong University (SJTU) in June 2024
 * **Research focus:** Natural Language Processing and Machine Learning
 
 Academic Background
